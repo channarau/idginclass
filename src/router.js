@@ -6,6 +6,7 @@ import Navbar from '@/components/includes/Navbar.vue';
 import Sidebar from '@/components/includes/Sidebar.vue';
 import Footer from '@/components/includes/Footer.vue';
 
+
 import { createRouter, createWebHistory } from 'vue-router';
 const routes = [
     {
@@ -30,3 +31,10 @@ const routes = [
     },
     { path: '/:pathMatch(.*)*', redirect: { name: 'SignIn' } },
 ];
+
+const router = createRouter({
+    history: createWebHistory(),
+    routes: routes,
+});
+
+export default router;
